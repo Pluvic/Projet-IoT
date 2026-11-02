@@ -6,7 +6,7 @@ const int BUTTON_PIN = 7;
 void setup() {
     Serial.begin(9600);
 
-    pinMode(BUTTON_PIN, INPUT);
+    pinMode(BUTTON_PIN, INPUT_PULLUP);
 
     if (!IMU.begin()) {
         Serial.println("Failed to initialize IMU!");
@@ -24,13 +24,17 @@ void loop() {
     int stateButton = digitalRead(BUTTON_PIN);
 
     if (stateButton == LOW) {
-        Serial.println("Gyroscopte informations: ")
+        Serial.println("Gyroscopte informations: ");
         if (IMU.gyroscopeAvailable()) {
             IMU.readGyroscope(x, y, z);
 
-            Serial.println("x : " + x)
-            Serial.println("y : " + y)
-            Serial.println("z : " + z)
+            Serial.println("x : ");
+            Serial.println(x);
+            Serial.println("y : " );
+            Serial.println(y);
+            Serial.println("z : ");
+            Serial.println(z);
+        }
     }
 
     else {
