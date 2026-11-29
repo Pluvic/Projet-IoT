@@ -52,5 +52,5 @@ void loop() {
   }
   Serial.println("END");
 
-  delay(200);  // anti-rebond
+  delay(200);
 }

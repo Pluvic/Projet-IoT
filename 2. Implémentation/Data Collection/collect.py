@@ -45,6 +45,6 @@ try:
             if len(ligne.split(",")) == 6:
                 lignes.append(ligne)
         else:
-            print(ligne)  # messages de la carte (PRET, erreurs...)
+            print(ligne)
 except KeyboardInterrupt:
     print("\nFin de la collecte.")
